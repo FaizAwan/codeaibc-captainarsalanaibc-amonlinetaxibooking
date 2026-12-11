@@ -1,222 +1,217 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Taxi SaaS | Fleet Management Platform</title>
-  <meta name="description" content="Professional taxi and fleet management platform with bookings, drivers, trips, fuel and maintenance.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaxiSaaS Pro | Fleet & Booking Platform</title>
+  <meta name="description" content="TaxiSaaS Pro: a demo fleet, booking and dispatch dashboard. Frontend demo only." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
-  <!-- ================= PUBLIC WEBSITE ================= -->
+  <!-- ===================== PUBLIC WEBSITE ===================== -->
   <div id="public-app">
-    <header class="public-header">
-      <a href="#home" class="brand" data-page="home">
-        <span class="brand-mark">TX</span>
-        <span class="brand-name">Taxi<em>SaaS</em></span>
-      </a>
-      <nav class="public-nav" id="nav-links">
-        <a href="#home" class="nav-link active" data-page="home">Home</a>
-        <a href="#about" class="nav-link" data-page="about">About</a>
-        <a href="#features" class="nav-link" data-page="features">Features</a>
-        <a href="#services" class="nav-link" data-page="services">Services</a>
-        <a href="#contact" class="nav-link" data-page="contact">Contact</a>
-        <a href="#login" class="btn btn-ghost btn-sm" data-page="login">Log in</a>
-        <a href="#signup" class="btn btn-primary btn-sm" data-page="signup">Get started</a>
-      </nav>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="#home" class="brand" data-page="home">
+          <span class="brand-mark">TX</span>
+          <span class="brand-name">TaxiSaaS<em>Pro</em></span>
+        </a>
+
+        <nav class="public-nav" id="nav-links" aria-label="Main navigation">
+          <a href="#home" data-page="home" class="active">Home</a>
+          <a href="#about" data-page="about">About</a>
+          <a href="#features" data-page="features">Features</a>
+          <a href="#services" data-page="services">Services</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#login" data-page="login" class="btn btn-ghost btn-sm">Log in</a>
+          <a href="#signup" data-page="signup" class="btn btn-primary btn-sm">Get started</a>
+        </nav>
+
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </header>
 
-    <main class="public-main">
-
-      <!-- Home -->
-      <section class="public-page active" id="page-home" data-page="home">
-        <div class="hero">
-          <div class="hero-copy fade-in">
-            <span class="eyebrow">Fleet management, reimagined</span>
-            <h1>Run your taxi business <span class="neon-text">from one dashboard</span></h1>
-            <p class="lead">Bookings, drivers, cars, trips, fuel and maintenance in a single secure workspace built for owners, dispatchers and drivers.</p>
+    <main>
+      <!-- HOME -->
+      <section class="public-page active" id="page-home" data-public="home">
+        <div class="hero container">
+          <div class="hero-copy">
+            <span class="eyebrow">Fleet &amp; booking platform</span>
+            <h1>Run your taxi business from <span class="gradient-text">one luxury dashboard</span></h1>
+            <p class="lead">Bookings, dispatch, drivers, vehicles and reports in a single calm, fast workspace. This site is a frontend demo.</p>
             <div class="hero-actions">
-              <a href="#signup" class="btn btn-primary" data-page="signup">Start free demo</a>
-              <a href="#features" class="btn btn-ghost" data-page="features">Explore features</a>
+              <a href="#signup" class="btn btn-primary" data-page="signup">Try the demo</a>
+              <a href="#features" class="btn btn-ghost" data-page="features">See features</a>
             </div>
-            <p class="muted small">Demo mode: data is stored in your browser only.</p>
           </div>
-          <div class="hero-visual glass-card fade-in">
-            <div class="orb orb-1"></div>
-            <div class="orb orb-2"></div>
-            <div class="mock-stat"><span>Active trips</span><strong>24</strong></div>
-            <div class="mock-stat"><span>Available drivers</span><strong>11</strong></div>
-            <div class="mock-stat"><span>Revenue today</span><strong>$4,380</strong></div>
+          <div class="hero-card glass-card">
+            <div class="hero-card-row"><span>Active trips</span><strong class="neon-text">12</strong></div>
+            <div class="hero-card-row"><span>Drivers online</span><strong class="neon-text">8</strong></div>
+            <div class="hero-card-row"><span>Revenue today</span><strong class="neon-text">$1,240</strong></div>
+            <p class="muted small">Sample figures for demonstration only.</p>
           </div>
         </div>
       </section>
 
-      <!-- About -->
-      <section class="public-page" id="page-about" data-page="about">
-        <div class="section-head">
-          <span class="eyebrow">About us</span>
-          <h2>Built for modern transport teams</h2>
-          <p class="lead">Taxi SaaS brings every part of your fleet into one place, with role-based access so each person sees only what they need.</p>
-        </div>
-        <div class="grid-3">
-          <div class="glass-card"><h3>Clarity</h3><p class="muted">One source of truth for cars, drivers and trips.</p></div>
-          <div class="glass-card"><h3>Control</h3><p class="muted">Role-based menus for every team member.</p></div>
-          <div class="glass-card"><h3>Speed</h3><p class="muted">Fast dispatch with clean, responsive screens.</p></div>
-        </div>
-      </section>
-
-      <!-- Features -->
-      <section class="public-page" id="page-features" data-page="features">
-        <div class="section-head">
-          <span class="eyebrow">Features</span>
-          <h2>Everything your fleet needs</h2>
-        </div>
-        <div class="grid-3">
-          <div class="glass-card"><h3>Bookings</h3><p class="muted">Create and track customer ride requests.</p></div>
-          <div class="glass-card"><h3>Fleet &amp; drivers</h3><p class="muted">Manage vehicles, drivers and their status.</p></div>
-          <div class="glass-card"><h3>Trips &amp; fuel</h3><p class="muted">Log trips, fuel purchases and mileage.</p></div>
-          <div class="glass-card"><h3>Maintenance</h3><p class="muted">Schedule service and never miss a due date.</p></div>
-          <div class="glass-card"><h3>Payments</h3><p class="muted">Record payments and see revenue at a glance.</p></div>
-          <div class="glass-card"><h3>Reports</h3><p class="muted">Summaries for owners and super admins.</p></div>
-        </div>
-      </section>
-
-      <!-- Services -->
-      <section class="public-page" id="page-services" data-page="services">
-        <div class="section-head">
-          <span class="eyebrow">Services</span>
-          <h2>Plans for every fleet size</h2>
-        </div>
-        <div class="grid-3">
-          <div class="glass-card pricing">
-            <h3>Starter</h3>
-            <p class="price">Free <small>demo</small></p>
-            <ul class="check-list"><li>Up to 5 cars</li><li>Basic bookings</li><li>Local demo data</li></ul>
-          </div>
-          <div class="glass-card pricing featured">
-            <h3>Growth</h3>
-            <p class="price">$49 <small>/mo</small></p>
-            <ul class="check-list"><li>Unlimited cars</li><li>Dispatch board</li><li>Reports</li></ul>
-          </div>
-          <div class="glass-card pricing">
-            <h3>Enterprise</h3>
-            <p class="price">Custom</p>
-            <ul class="check-list"><li>Multi-tenant</li><li>Priority support</li><li>Custom integrations</li></ul>
+      <!-- ABOUT -->
+      <section class="public-page" id="page-about" data-public="about">
+        <div class="container section">
+          <h2>About TaxiSaaS Pro</h2>
+          <p class="lead">TaxiSaaS Pro is a multi-role fleet management concept covering owners, dispatchers, drivers and customers. The current build is a frontend demonstration.</p>
+          <div class="grid-3">
+            <div class="glass-card"><h3>Clear roles</h3><p class="muted">Each role sees only the modules it needs.</p></div>
+            <div class="glass-card"><h3>Simple flows</h3><p class="muted">Book, dispatch, track and report from one place.</p></div>
+            <div class="glass-card"><h3>Built to extend</h3><p class="muted">Ready to connect to a real backend later.</p></div>
           </div>
         </div>
       </section>
 
-      <!-- Contact -->
-      <section class="public-page" id="page-contact" data-page="contact">
-        <div class="section-head">
-          <span class="eyebrow">Contact</span>
-          <h2>Talk to our team</h2>
+      <!-- FEATURES -->
+      <section class="public-page" id="page-features" data-public="features">
+        <div class="container section">
+          <h2>Features</h2>
+          <div class="grid-3">
+            <div class="glass-card"><h3>Bookings</h3><p class="muted">Create and manage customer bookings.</p></div>
+            <div class="glass-card"><h3>Dispatch</h3><p class="muted">Assign drivers and cars to trips.</p></div>
+            <div class="glass-card"><h3>Fleet</h3><p class="muted">Track vehicles, fuel and maintenance.</p></div>
+            <div class="glass-card"><h3>Reports</h3><p class="muted">Summaries of revenue and activity.</p></div>
+            <div class="glass-card"><h3>Roles</h3><p class="muted">Super Admin, Owner, Dispatcher, Driver and Customer menus.</p></div>
+            <div class="glass-card"><h3>GPS</h3><p class="muted">Map view placeholder (demo only).</p></div>
+          </div>
         </div>
-        <form class="form-card glass-card" id="contact-form" novalidate>
-          <div class="field">
-            <label for="contact-name">Name</label>
-            <input class="input" id="contact-name" type="text" placeholder="Your name" required>
-          </div>
-          <div class="field">
-            <label for="contact-email">Email</label>
-            <input class="input" id="contact-email" type="email" placeholder="you@company.com" required>
-          </div>
-          <div class="field">
-            <label for="contact-message">Message</label>
-            <textarea class="input" id="contact-message" rows="4" placeholder="How can we help?" required></textarea>
-          </div>
-          <button class="btn btn-primary" type="submit">Send message</button>
-          <p class="muted small">Demo: messages are saved in your browser only.</p>
-        </form>
       </section>
 
-      <!-- Login -->
-      <section class="public-page" id="page-login" data-page="login">
-        <div class="auth-wrap">
-          <form class="form-card glass-card auth-card" id="login-form" novalidate>
-            <h2>Welcome back</h2>
+      <!-- SERVICES -->
+      <section class="public-page" id="page-services" data-public="services">
+        <div class="container section">
+          <h2>Services</h2>
+          <div class="grid-3">
+            <div class="glass-card"><h3>Airport transfers</h3><p class="muted">Scheduled pickups with flight-aware planning.</p></div>
+            <div class="glass-card"><h3>Corporate accounts</h3><p class="muted">Monthly invoicing for business clients.</p></div>
+            <div class="glass-card"><h3>Fleet leasing</h3><p class="muted">Vehicle and driver management for operators.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="public-page" id="page-contact" data-public="contact">
+        <div class="container section narrow">
+          <h2>Contact us</h2>
+          <p class="lead">Send a message. It is stored in this browser only (demo).</p>
+          <form id="contact-form" class="glass-card form-card" novalidate>
+            <div class="field">
+              <label for="contact-name">Name</label>
+              <input class="input" id="contact-name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="field">
+              <label for="contact-email">Email</label>
+              <input class="input" id="contact-email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="field">
+              <label for="contact-message">Message</label>
+              <textarea class="input" id="contact-message" rows="4" placeholder="How can we help?" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Send message</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- LOGIN -->
+      <section class="public-page" id="page-login" data-public="login">
+        <div class="container section narrow">
+          <form id="login-form" class="glass-card form-card" novalidate>
+            <h2>Log in</h2>
             <p class="muted small">Demo accounts: superadmin / owner / dispatcher / driver / customer. Password: <code>demo123</code></p>
             <div class="field">
               <label for="login-username">Username</label>
-              <input class="input" id="login-username" type="text" autocomplete="username" required>
+              <input class="input" id="login-username" type="text" autocomplete="username" required />
             </div>
             <div class="field">
               <label for="login-password">Password</label>
-              <input class="input" id="login-password" type="password" autocomplete="current-password" required>
+              <input class="input" id="login-password" type="password" autocomplete="current-password" required />
             </div>
-            <p class="error-text" id="login-error" role="alert"></p>
+            <p class="form-error" id="login-error" role="alert"></p>
             <button class="btn btn-primary btn-block" type="submit">Log in</button>
             <p class="muted small center">No account? <a href="#signup" data-page="signup">Sign up</a></p>
           </form>
         </div>
       </section>
 
-      <!-- Signup -->
-      <section class="public-page" id="page-signup" data-page="signup">
-        <div class="auth-wrap">
-          <form class="form-card glass-card auth-card" id="signup-form" novalidate>
-            <h2>Create your workspace</h2>
+      <!-- SIGNUP -->
+      <section class="public-page" id="page-signup" data-public="signup">
+        <div class="container section narrow">
+          <form id="signup-form" class="glass-card form-card" novalidate>
+            <h2>Create account</h2>
+            <p class="muted small">Demo only. Accounts are saved in this browser.</p>
             <div class="field">
-              <label for="signup-company">Company name</label>
-              <input class="input" id="signup-company" type="text" required>
+              <label for="signup-name">Full name</label>
+              <input class="input" id="signup-name" type="text" required />
             </div>
             <div class="field">
-              <label for="signup-email">Email</label>
-              <input class="input" id="signup-email" type="email" required>
+              <label for="signup-username">Username</label>
+              <input class="input" id="signup-username" type="text" required />
             </div>
             <div class="field">
               <label for="signup-password">Password</label>
-              <input class="input" id="signup-password" type="password" minlength="6" required>
+              <input class="input" id="signup-password" type="password" minlength="6" required />
             </div>
-            <p class="error-text" id="signup-error" role="alert"></p>
-            <button class="btn btn-primary btn-block" type="submit">Create demo account</button>
-            <p class="muted small center">Already registered? <a href="#login" data-page="login">Log in</a></p>
+            <div class="field">
+              <label for="signup-role">Role</label>
+              <select class="input" id="signup-role">
+                <option value="customer">Customer</option>
+                <option value="driver">Driver</option>
+                <option value="dispatcher">Dispatcher</option>
+                <option value="owner">Owner</option>
+              </select>
+            </div>
+            <p class="form-error" id="signup-error" role="alert"></p>
+            <button class="btn btn-primary btn-block" type="submit">Sign up</button>
           </form>
         </div>
       </section>
-
     </main>
 
-    <footer class="public-footer">
-      <p>&copy; <span id="year"></span> Taxi SaaS. Demo frontend. <span class="muted">Backend, real auth and GPS are not connected.</span></p>
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> TaxiSaaS Pro. Frontend demo.</p>
+      </div>
     </footer>
   </div>
 
-  <!-- ================= DASHBOARD APP ================= -->
-  <div id="dashboard-app" class="dashboard-app hidden">
-    <aside class="sidebar" id="sidebar">
-      <div class="sidebar-top">
-        <a href="#dashboard" class="brand" data-module="overview">
+  <!-- ===================== DASHBOARD ===================== -->
+  <div id="dashboard-app" hidden>
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+      <div class="sidebar-head">
+        <a href="#home" class="brand" data-page="home">
           <span class="brand-mark">TX</span>
-          <span class="brand-name">Taxi<em>SaaS</em></span>
+          <span class="brand-name">TaxiSaaS<em>Pro</em></span>
         </a>
-        <button class="icon-btn sidebar-collapse-btn" id="sidebar-collapse" aria-label="Collapse sidebar" title="Collapse sidebar">&#9776;</button>
+        <button class="icon-btn sidebar-collapse" id="sidebar-collapse" aria-label="Collapse sidebar">&#10094;</button>
       </div>
-      <nav class="sidebar-nav" id="sidebar-nav" aria-label="Main navigation"></nav>
+
+      <nav class="sidebar-nav" id="sidebar-nav" aria-label="Dashboard navigation"></nav>
+
       <div class="sidebar-foot">
         <button class="btn btn-ghost btn-block" id="sidebar-logout">Log out</button>
       </div>
     </aside>
-    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
 
     <div class="main-area">
       <header class="topbar">
         <button class="icon-btn hamburger" id="hamburger" aria-label="Open navigation" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
-        <div class="topbar-title">
-          <span class="muted small">Dashboard</span>
-          <h1 id="page-title">Overview</h1>
-        </div>
-        <div class="topbar-actions">
-          <button class="icon-btn" id="notif-btn" aria-label="Notifications" title="Notifications">&#128276;</button>
+        <h1 class="page-title" id="page-title">Dashboard</h1>
+        <div class="topbar-right">
+          <button class="icon-btn" id="notif-btn" aria-label="Notifications" title="Notifications (demo)">&#128276;</button>
           <div class="user-chip">
             <span class="avatar" id="user-avatar">?</span>
             <div class="user-meta">
@@ -228,7 +223,9 @@
         </div>
       </header>
 
-      <main class="content" id="section-body" aria-live="polite"></main>
+      <main class="content" id="content">
+        <div id="section-body" class="section-body"></div>
+      </main>
     </div>
   </div>
 
@@ -237,4 +234,3 @@
   <script src="js/app.js"></script>
 </body>
 </html>
-```
