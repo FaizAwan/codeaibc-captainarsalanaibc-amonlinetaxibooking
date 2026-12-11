@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Taxi Booking</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">Online Taxi Booking</a>
+    <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+    <nav>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#login" class="btn btn-small">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Landing / marketing section -->
+    <section id="home" class="hero">
+      <h1>Book a ride in seconds</h1>
+      <p>A simple, multi-tenant taxi platform for owners, dispatchers, drivers and customers.</p>
+      <a href="#login" class="btn btn-primary">Get started</a>
+    </section>
+
+    <section id="features" class="section">
+      <h2>Features</h2>
+      <div class="grid">
+        <div class="card"><h3>Live booking</h3><p>Customers book trips and track their status.</p></div>
+        <div class="card"><h3>Fleet management</h3><p>Manage cars, drivers, fuel and maintenance.</p></div>
+        <div class="card"><h3>Payments</h3><p>Track subscriptions and payment history.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact us</h2>
+      <form id="contact-form" class="form">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Your email" required>
+        <textarea name="message" id="contact-message" placeholder="Your message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send</button>
+      </form>
+    </section>
+
+    <!-- Login section -->
+    <section id="login" class="section">
+      <h2>Login</h2>
+      <form id="login-form" class="form">
+        <input type="text" id="login-username" placeholder="Username" required>
+        <input type="password" id="login-password" placeholder="Password" required>
+        <p id="login-error" class="error"></p>
+        <button type="submit" class="btn btn-primary">Log in</button>
+      </form>
+      <p class="hint">Demo accounts: owner / owner123 &middot; dispatcher / dispatch123 &middot; driver / driver123 &middot; customer / customer123</p>
+    </section>
+
+    <!-- Dashboard (shown after login) -->
+    <section id="dashboard-app" class="dashboard" hidden>
+      <aside class="sidebar">
+        <p>Signed in as <strong id="user-name"></strong></p>
+        <p class="role" id="user-role"></p>
+        <a href="#" class="side-link active" data-section="overview">Overview</a>
+        <a href="#" class="side-link" data-section="cars">Cars</a>
+        <a href="#" class="side-link" data-section="drivers">Drivers</a>
+        <a href="#" class="side-link" data-section="bookings">Bookings</a>
+        <a href="#" class="side-link" data-section="fuel">Fuel</a>
+        <a href="#" class="side-link" data-section="maintenance">Maintenance</a>
+        <button id="logout-btn" class="btn btn-small">Log out</button>
+      </aside>
+      <div class="dash-main">
+        <div id="section-body"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
