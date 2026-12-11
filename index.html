@@ -1,86 +1,279 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Online Taxi Booking</title>
-  <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AM.OnlineTaxiBooking | Premium Neon Taxi Platform</title>
+  <meta name="description" content="AM.OnlineTaxiBooking: a premium SaaS platform for taxi fleets, dispatch, drivers, bookings and payments." />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
-  <header class="site-header">
-    <a class="brand" href="index.html">Online Taxi Booking</a>
-    <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
-    <nav>
-      <ul id="nav-links" class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#features">Features</a></li>
+  <!-- ===== Public website header ===== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav">
+      <a href="index.html" class="brand">
+        <span class="brand-mark"><i data-lucide="car-front"></i></span>
+        AM.OnlineTaxiBooking
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#features" class="active">Features</a></li>
+        <li><a href="#fleet">Fleet</a></li>
+        <li><a href="#pricing">Pricing</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><a href="#login" class="btn btn-small">Login</a></li>
+        <li><a href="#login" class="btn btn-small btn-primary" style="margin-left:8px;">Login</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <!-- Landing / marketing section -->
-    <section id="home" class="hero">
-      <h1>Book a ride in seconds</h1>
-      <p>A simple, multi-tenant taxi platform for owners, dispatchers, drivers and customers.</p>
-      <a href="#login" class="btn btn-primary">Get started</a>
-    </section>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="eyebrow">Next-generation taxi operations</span>
+          <h1>Run your taxi fleet with <span class="gradient-text">neon-fast precision</span></h1>
+          <p class="lead">
+            Bookings, dispatch, drivers, fuel, maintenance and earnings in one
+            premium platform. Built for multi-tenant taxi companies that want to scale.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary"><i data-lucide="rocket"></i> Start free trial</a>
+            <a href="#features" class="btn"><i data-lucide="play-circle"></i> Explore features</a>
+          </div>
+        </div>
 
-    <section id="features" class="section">
-      <h2>Features</h2>
-      <div class="grid">
-        <div class="card"><h3>Live booking</h3><p>Customers book trips and track their status.</p></div>
-        <div class="card"><h3>Fleet management</h3><p>Manage cars, drivers, fuel and maintenance.</p></div>
-        <div class="card"><h3>Payments</h3><p>Track subscriptions and payment history.</p></div>
+        <div class="hero-photo reveal">
+          <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80"
+               alt="Premium black sedan taxi on a city street at night" />
+          <div class="hero-badge">
+            <span class="dot"></span> 24 cars online &middot; Dispatch live
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats-strip">
+          <div class="stat-card reveal">
+            <div class="label">Trips managed</div>
+            <div class="stat-value">120K+</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="label">Active fleets</div>
+            <div class="stat-value">340</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="label">Avg. dispatch time</div>
+            <div class="stat-value">38s</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="label">Uptime</div>
+            <div class="stat-value">99.9%</div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="section">
-      <h2>Contact us</h2>
-      <form id="contact-form" class="form">
-        <input type="text" name="name" placeholder="Your name" required>
-        <input type="email" name="email" placeholder="Your email" required>
-        <textarea name="message" id="contact-message" placeholder="Your message" required></textarea>
-        <button type="submit" class="btn btn-primary">Send</button>
-      </form>
-    </section>
+    <!-- ===== Features ===== -->
+    <section class="section" id="features">
+      <div class="container">
+        <span class="eyebrow" style="display:block;text-align:center;">Platform</span>
+        <h2 class="section-title">Everything your taxi company needs</h2>
+        <p class="section-sub">A complete operating system for bookings, fleet and finance, with tenant-level isolation and role-based access.</p>
 
-    <!-- Login section -->
-    <section id="login" class="section">
-      <h2>Login</h2>
-      <form id="login-form" class="form">
-        <input type="text" id="login-username" placeholder="Username" required>
-        <input type="password" id="login-password" placeholder="Password" required>
-        <p id="login-error" class="error"></p>
-        <button type="submit" class="btn btn-primary">Log in</button>
-      </form>
-      <p class="hint">Demo accounts: owner / owner123 &middot; dispatcher / dispatch123 &middot; driver / driver123 &middot; customer / customer123</p>
-    </section>
-
-    <!-- Dashboard (shown after login) -->
-    <section id="dashboard-app" class="dashboard" hidden>
-      <aside class="sidebar">
-        <p>Signed in as <strong id="user-name"></strong></p>
-        <p class="role" id="user-role"></p>
-        <a href="#" class="side-link active" data-section="overview">Overview</a>
-        <a href="#" class="side-link" data-section="cars">Cars</a>
-        <a href="#" class="side-link" data-section="drivers">Drivers</a>
-        <a href="#" class="side-link" data-section="bookings">Bookings</a>
-        <a href="#" class="side-link" data-section="fuel">Fuel</a>
-        <a href="#" class="side-link" data-section="maintenance">Maintenance</a>
-        <button id="logout-btn" class="btn btn-small">Log out</button>
-      </aside>
-      <div class="dash-main">
-        <div id="section-body"></div>
+        <div class="stats" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+          <div class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="calendar-check"></i></div>
+            <h3>Smart bookings</h3>
+            <p>Online and phone bookings with instant confirmation, channels and fare estimates.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="radar"></i></div>
+            <h3>Live dispatch</h3>
+            <p>Assign the nearest available driver and track every trip from pickup to drop-off.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="fuel"></i></div>
+            <h3>Fuel &amp; maintenance</h3>
+            <p>Log fuel purchases and service schedules, with alerts before maintenance is due.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="wallet"></i></div>
+            <h3>Payments &amp; earnings</h3>
+            <p>Track payments, driver earnings and company revenue in clean, exportable reports.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="shield-check"></i></div>
+            <h3>Secure by design</h3>
+            <p>Role-based dashboards for admins, owners, dispatchers, drivers and customers.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="bar-chart-3"></i></div>
+            <h3>Reports &amp; insights</h3>
+            <p>Beautiful neon charts that show utilisation, revenue and driver performance at a glance.</p>
+          </div>
+        </div>
       </div>
     </section>
+
+    <!-- ===== Fleet photography ===== -->
+    <section class="section" id="fleet" style="padding-top:0;">
+      <div class="container">
+        <span class="eyebrow" style="display:block;text-align:center;">Fleet</span>
+        <h2 class="section-title">Built for every kind of ride</h2>
+        <p class="section-sub">From executive sedans to city cabs, manage every vehicle in one place.</p>
+
+        <div class="photo-band">
+          <figure class="reveal">
+            <img src="https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=900&q=80"
+                 alt="Yellow taxi cab driving through a busy city" />
+            <figcaption>City taxi fleet</figcaption>
+          </figure>
+          <figure class="reveal">
+            <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=900&q=80"
+                 alt="Luxury black car parked on a modern street" />
+            <figcaption>Executive transfers</figcaption>
+          </figure>
+          <figure class="reveal">
+            <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=900&q=80"
+                 alt="Illuminated city skyline at dusk" />
+            <figcaption>Airport &amp; city routes</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Pricing ===== -->
+    <section class="section" id="pricing" style="padding-top:0;">
+      <div class="container">
+        <span class="eyebrow" style="display:block;text-align:center;">Pricing</span>
+        <h2 class="section-title">Plans that scale with your fleet</h2>
+        <p class="section-sub">Start small, upgrade when you grow. Cancel anytime.</p>
+
+        <div class="pricing-grid">
+          <div class="price-card reveal">
+            <h3>Starter</h3>
+            <p class="muted">For independent operators</p>
+            <div class="price">$29<small> / month</small></div>
+            <ul>
+              <li>Up to 5 cars</li>
+              <li>Bookings &amp; dispatch</li>
+              <li>Basic reports</li>
+            </ul>
+            <a href="#contact" class="btn btn-block">Choose Starter</a>
+          </div>
+
+          <div class="price-card featured reveal">
+            <span class="tag">Most popular</span>
+            <h3>Growth</h3>
+            <p class="muted">For growing taxi companies</p>
+            <div class="price">$89<small> / month</small></div>
+            <ul>
+              <li>Up to 50 cars</li>
+              <li>Drivers, fuel &amp; maintenance</li>
+              <li>Payments &amp; earnings</li>
+              <li>Priority support</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block">Choose Growth</a>
+          </div>
+
+          <div class="price-card reveal">
+            <h3>Enterprise</h3>
+            <p class="muted">For multi-branch fleets</p>
+            <div class="price">Custom</div>
+            <ul>
+              <li>Unlimited cars &amp; tenants</li>
+              <li>Custom integrations</li>
+              <li>Dedicated success manager</li>
+            </ul>
+            <a href="#contact" class="btn btn-block">Contact sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section" id="contact" style="padding-top:0;">
+      <div class="container">
+        <div class="cta reveal" style="margin-bottom:40px;">
+          <h2>Ready to modernise your fleet?</h2>
+          <p>Launch your taxi business on a platform built for speed, security and growth.</p>
+          <a href="#contact-form" class="btn btn-primary"><i data-lucide="send"></i> Request a demo</a>
+        </div>
+
+        <div class="form-card reveal" id="contact-form-card">
+          <h2 style="text-align:center;margin-bottom:8px;">Contact us</h2>
+          <p class="muted" style="text-align:center;margin-bottom:24px;">We reply within one business day.</p>
+          <form id="contact-form" novalidate>
+            <div class="field">
+              <label for="contact-name">Full name</label>
+              <input id="contact-name" name="name" type="text" placeholder="Jane Doe" required />
+            </div>
+            <div class="field">
+              <label for="contact-email">Work email</label>
+              <input id="contact-email" name="email" type="email" placeholder="jane@company.com" required />
+            </div>
+            <div class="field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" placeholder="Tell us about your fleet"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Login ===== -->
+    <section class="section" id="login" style="padding-top:0;">
+      <div class="container">
+        <div class="form-card reveal">
+          <h2 style="text-align:center;margin-bottom:8px;">Sign in</h2>
+          <p class="muted" style="text-align:center;margin-bottom:24px;">Access your dashboard</p>
+          <form id="login-form" novalidate>
+            <div class="field">
+              <label for="login-username">Username</label>
+              <input id="login-username" name="username" type="text" placeholder="owner" autocomplete="username" />
+            </div>
+            <div class="field">
+              <label for="login-password">Password</label>
+              <input id="login-password" name="password" type="password" placeholder="••••••••" autocomplete="current-password" />
+            </div>
+            <div class="error-text" id="login-error"></div>
+            <button type="submit" class="btn btn-primary btn-block">Sign in</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Dashboard (rendered by js/app.js) ===== -->
+    <div id="dashboard-app" hidden></div>
   </main>
 
-  <div id="toast" class="toast"></div>
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; <span id="year"></span> AM.OnlineTaxiBooking. All rights reserved.</span>
+      <span>Premium taxi operations, reimagined.</span>
+    </div>
+  </footer>
 
+  <!-- Toast notifications -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/lucide@0.263.1/dist/umd/lucide.min.js"></script>
   <script src="js/app.js"></script>
+  <script>
+    // Render Lucide icons and set the year once the page loads
+    document.addEventListener("DOMContentLoaded", function () {
+      if (window.lucide) { lucide.createIcons(); }
+      var y = document.getElementById("year");
+      if (y) { y.textContent = new Date().getFullYear(); }
+    });
+  </script>
 </body>
 </html>
