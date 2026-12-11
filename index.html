@@ -1,252 +1,237 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AM Online Taxi Booking</title>
-  <meta name="description" content="AM Online Taxi Booking - book a car, manage drivers, trips, fleet and payments in one place.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Book a cab or car online. Fast, safe and reliable rides with fleet, driver and trip management." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
-  <!-- ===================== PUBLIC WEBSITE ===================== -->
+  <!-- ============ PUBLIC WEBSITE ============ -->
   <div id="public-app">
     <header class="site-header">
       <a href="#home" class="brand" data-page="home">
         <span class="brand-mark">AM</span>
         <span class="brand-text">Online Taxi</span>
       </a>
-      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <nav>
+      <nav class="public-nav" aria-label="Main navigation">
         <ul id="nav-links" class="nav-links">
           <li><a href="#home" data-page="home" class="active">Home</a></li>
           <li><a href="#about" data-page="about">About</a></li>
           <li><a href="#features" data-page="features">Features</a></li>
           <li><a href="#services" data-page="services">Services</a></li>
           <li><a href="#contact" data-page="contact">Contact</a></li>
-          <li><a href="#login" data-page="login" class="btn btn-ghost btn-sm">Login</a></li>
-          <li><a href="#signup" data-page="signup" class="btn btn-primary btn-sm">Get Started</a></li>
         </ul>
+        <div class="nav-actions">
+          <a href="#login" class="btn btn-ghost" data-page="login">Log in</a>
+          <a href="#signup" class="btn btn-primary" data-page="signup">Sign up</a>
+        </div>
       </nav>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
     </header>
 
     <main>
-      <!-- HOME -->
-      <section id="page-home" class="public-page active">
+      <!-- Home -->
+      <section id="page-home" class="public-page active" data-page="home">
         <div class="hero">
-          <div class="hero-content fade-in">
-            <span class="eyebrow">Fast · Safe · Reliable</span>
-            <h1>Book your ride in seconds.</h1>
-            <p class="lead">AM Online Taxi connects riders with verified drivers, live GPS tracking, transparent fares and instant booking confirmations.</p>
-            <div class="hero-actions">
-              <a href="#signup" data-page="signup" class="btn btn-primary btn-lg">Book a Ride</a>
-              <a href="#features" data-page="features" class="btn btn-ghost btn-lg">Explore Features</a>
+          <div class="hero-text fade-in">
+            <span class="badge">Live fleet • 24/7 support</span>
+            <h1>Your ride, <span class="gradient-text">booked in seconds</span>.</h1>
+            <p class="muted">Book cabs and cars online, track your driver in real time, and pay the way you like. Built for riders, drivers and fleet owners.</p>
+            <div class="hero-cta">
+              <a href="#signup" class="btn btn-primary btn-lg" data-page="signup">Get started</a>
+              <a href="#features" class="btn btn-ghost btn-lg" data-page="features">Explore features</a>
             </div>
           </div>
           <div class="hero-card glass-card fade-in">
-            <h3>Quick Estimate</h3>
-            <div class="estimate-row"><span>Base fare</span><strong>PKR 200</strong></div>
-            <div class="estimate-row"><span>Per kilometre</span><strong>PKR 40</strong></div>
-            <div class="estimate-row"><span>Typical ride (10 km)</span><strong>PKR 600</strong></div>
-            <a href="#signup" data-page="signup" class="btn btn-primary btn-block">Start Booking</a>
+            <h3>Quick booking</h3>
+            <p class="muted">Pickup, drop-off and car type — done.</p>
+            <ul class="hero-list">
+              <li>Instant fare estimate</li>
+              <li>Verified drivers</li>
+              <li>Live trip tracking</li>
+              <li>Cash &amp; card payments</li>
+            </ul>
           </div>
         </div>
       </section>
 
-      <!-- ABOUT -->
-      <section id="page-about" class="public-page">
+      <!-- About -->
+      <section id="page-about" class="public-page" data-page="about">
         <div class="section-head">
-          <h2>About AM Online Taxi</h2>
-          <p class="muted">We are a taxi and car-rental platform built for reliable daily mobility.</p>
+          <h2>About us</h2>
+          <p class="muted">We connect riders with reliable drivers and give fleet owners full control of their cars, trips and earnings.</p>
         </div>
         <div class="grid-3">
-          <article class="glass-card"><h3>Our Mission</h3><p>Make every trip safe, affordable and easy to book from any device.</p></article>
-          <article class="glass-card"><h3>Our Drivers</h3><p>Every driver is verified, licensed and rated by riders after each trip.</p></article>
-          <article class="glass-card"><h3>Our Fleet</h3><p>Sedans, SUVs and vans, all maintained on a strict service schedule.</p></article>
+          <div class="glass-card"><h3>Our mission</h3><p class="muted">Safe, affordable and transparent rides for everyone.</p></div>
+          <div class="glass-card"><h3>Our values</h3><p class="muted">Trust, punctuality and respect for riders and drivers.</p></div>
+          <div class="glass-card"><h3>Our team</h3><p class="muted">Engineers and operators who care about every trip.</p></div>
         </div>
       </section>
 
-      <!-- FEATURES -->
-      <section id="page-features" class="public-page">
+      <!-- Features -->
+      <section id="page-features" class="public-page" data-page="features">
         <div class="section-head">
           <h2>Features</h2>
-          <p class="muted">Everything you need to book, track and pay for a ride.</p>
+          <p class="muted">Everything a modern cab or car rental business needs.</p>
         </div>
         <div class="grid-3">
-          <article class="glass-card"><h3>Instant Booking</h3><p>Choose pickup and drop-off, pick a car and confirm in seconds.</p></article>
-          <article class="glass-card"><h3>Live GPS Tracking</h3><p>Follow your driver on the map from pickup to destination.</p></article>
-          <article class="glass-card"><h3>Transparent Fares</h3><p>See the fare before you confirm. No hidden charges.</p></article>
-          <article class="glass-card"><h3>Trip History</h3><p>Access all past rides, receipts and payment records.</p></article>
-          <article class="glass-card"><h3>Driver Management</h3><p>Operators manage drivers, shifts and vehicle assignments.</p></article>
-          <article class="glass-card"><h3>Reports & Analytics</h3><p>Revenue, trips and fuel insights for fleet owners.</p></article>
+          <div class="glass-card"><h3>Online booking</h3><p class="muted">Book pickup and drop-off with an instant fare.</p></div>
+          <div class="glass-card"><h3>Fleet management</h3><p class="muted">Cars, drivers, fuel and maintenance in one place.</p></div>
+          <div class="glass-card"><h3>GPS tracking</h3><p class="muted">Follow every vehicle on the map.</p></div>
+          <div class="glass-card"><h3>Payments</h3><p class="muted">Cash, card and wallet with full records.</p></div>
+          <div class="glass-card"><h3>Reports</h3><p class="muted">Revenue, trips and performance at a glance.</p></div>
+          <div class="glass-card"><h3>Role access</h3><p class="muted">Owner, dispatcher, driver, customer and admin views.</p></div>
         </div>
       </section>
 
-      <!-- SERVICES -->
-      <section id="page-services" class="public-page">
+      <!-- Services -->
+      <section id="page-services" class="public-page" data-page="services">
         <div class="section-head">
           <h2>Services</h2>
-          <p class="muted">Pick the service that fits your journey.</p>
+          <p class="muted">Choose the ride that fits your trip.</p>
         </div>
         <div class="grid-3">
-          <article class="glass-card"><h3>City Rides</h3><p>Quick point-to-point rides across the city, 24/7.</p></article>
-          <article class="glass-card"><h3>Airport Transfers</h3><p>Scheduled pickups with flight tracking and meet-and-greet.</p></article>
-          <article class="glass-card"><h3>Corporate Travel</h3><p>Monthly accounts, invoices and priority dispatch for teams.</p></article>
+          <div class="glass-card"><h3>City cab</h3><p class="muted">Quick everyday rides across the city.</p></div>
+          <div class="glass-card"><h3>Car rental</h3><p class="muted">Self-drive or with driver, by the hour or day.</p></div>
+          <div class="glass-card"><h3>Airport transfer</h3><p class="muted">Fixed-fare, on-time airport pickups.</p></div>
         </div>
       </section>
 
-      <!-- CONTACT -->
-      <section id="page-contact" class="public-page">
+      <!-- Contact -->
+      <section id="page-contact" class="public-page" data-page="contact">
         <div class="section-head">
-          <h2>Contact Us</h2>
-          <p class="muted">Send us a message and our team will reply shortly.</p>
+          <h2>Contact us</h2>
+          <p class="muted">Send us a message and we will reply soon.</p>
         </div>
         <form id="contact-form" class="form-card glass-card" novalidate>
           <div class="field">
             <label for="contact-name">Name</label>
-            <input id="contact-name" class="input" type="text" placeholder="Your name" required>
+            <input id="contact-name" class="input" type="text" placeholder="Your name" required />
           </div>
           <div class="field">
             <label for="contact-email">Email</label>
-            <input id="contact-email" class="input" type="email" placeholder="you@example.com" required>
+            <input id="contact-email" class="input" type="email" placeholder="you@example.com" required />
           </div>
           <div class="field">
             <label for="contact-message">Message</label>
             <textarea id="contact-message" class="input" rows="5" placeholder="How can we help?" required></textarea>
           </div>
-          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          <button type="submit" class="btn btn-primary">Send message</button>
         </form>
       </section>
 
-      <!-- LOGIN -->
-      <section id="page-login" class="public-page">
+      <!-- Login -->
+      <section id="page-login" class="public-page" data-page="login">
         <div class="auth-wrap">
           <form id="login-form" class="form-card glass-card" novalidate>
             <h2>Welcome back</h2>
-            <p class="muted">Sign in to your AM Online Taxi account.</p>
+            <p class="muted">Log in to your dashboard.</p>
             <div class="field">
               <label for="login-username">Username</label>
-              <input id="login-username" class="input" type="text" placeholder="Username" autocomplete="username" required>
+              <input id="login-username" class="input" type="text" placeholder="username" autocomplete="username" required />
             </div>
             <div class="field">
               <label for="login-password">Password</label>
-              <input id="login-password" class="input" type="password" placeholder="Password" autocomplete="current-password" required>
+              <input id="login-password" class="input" type="password" placeholder="••••••••" autocomplete="current-password" required />
             </div>
             <p id="login-error" class="error-text" role="alert"></p>
-            <button type="submit" class="btn btn-primary btn-block">Login</button>
-            <p class="muted small">Demo: <code>owner</code>, <code>dispatcher</code>, <code>driver</code>, <code>customer</code>, <code>admin</code> — password <code>demo123</code></p>
+            <button type="submit" class="btn btn-primary btn-block">Log in</button>
+            <p class="muted small">Demo: <code>owner</code> / <code>owner123</code> · <code>driver</code> / <code>driver123</code> · <code>customer</code> / <code>customer123</code></p>
           </form>
         </div>
       </section>
 
-      <!-- SIGNUP -->
-      <section id="page-signup" class="public-page">
+      <!-- Signup -->
+      <section id="page-signup" class="public-page" data-page="signup">
         <div class="auth-wrap">
           <form id="signup-form" class="form-card glass-card" novalidate>
-            <h2>Create your account</h2>
-            <p class="muted">Join AM Online Taxi as a rider, driver or fleet owner.</p>
+            <h2>Create account</h2>
+            <p class="muted">Join as a customer, driver or owner.</p>
             <div class="field">
               <label for="signup-name">Full name</label>
-              <input id="signup-name" class="input" type="text" placeholder="Full name" required>
+              <input id="signup-name" class="input" type="text" placeholder="Your name" required />
             </div>
             <div class="field">
               <label for="signup-email">Email</label>
-              <input id="signup-email" class="input" type="email" placeholder="you@example.com" required>
+              <input id="signup-email" class="input" type="email" placeholder="you@example.com" required />
             </div>
             <div class="field">
-              <label for="signup-role">I am a</label>
+              <label for="signup-role">Account type</label>
               <select id="signup-role" class="input">
-                <option value="customer">Customer (book rides)</option>
+                <option value="customer">Customer</option>
                 <option value="driver">Driver</option>
                 <option value="owner">Fleet owner</option>
               </select>
             </div>
             <div class="field">
               <label for="signup-password">Password</label>
-              <input id="signup-password" class="input" type="password" placeholder="At least 6 characters" required>
+              <input id="signup-password" class="input" type="password" placeholder="At least 6 characters" autocomplete="new-password" required />
             </div>
             <p id="signup-error" class="error-text" role="alert"></p>
-            <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+            <button type="submit" class="btn btn-primary btn-block">Create account</button>
           </form>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>&copy; <span id="year"></span> AM Online Taxi. All rights reserved.</p>
+      <p>&copy; <span id="year"></span> AM Online Taxi Booking. All rights reserved.</p>
     </footer>
   </div>
 
-  <!-- ===================== DASHBOARD ===================== -->
-  <div id="dashboard-app" class="dashboard" hidden>
-    <aside id="sidebar" class="sidebar" aria-label="Main navigation">
-      <div class="sidebar-head">
-        <a href="#dashboard" class="brand brand-sm" data-nav="overview">
+  <!-- ============ DASHBOARD ============ -->
+  <div id="dashboard-app" hidden>
+    <aside id="sidebar" class="sidebar" aria-label="Dashboard navigation">
+      <div class="sidebar-top">
+        <div class="brand">
           <span class="brand-mark">AM</span>
-          <span class="brand-text">Online Taxi</span>
-        </a>
-        <button id="sidebar-collapse" class="icon-btn sidebar-collapse-btn" aria-label="Collapse sidebar" title="Collapse sidebar">
-          <span class="collapse-icon">&#9664;</span>
-        </button>
+          <span class="brand-text">Taxi Console</span>
+        </div>
+        <button id="sidebar-collapse" class="icon-btn" aria-label="Collapse sidebar" title="Collapse">‹</button>
       </div>
 
-      <nav class="sidebar-nav-wrap">
-        <div id="sidebar-nav" class="sidebar-nav"></div>
-      </nav>
+      <nav id="sidebar-nav" class="sidebar-nav"></nav>
 
-      <div class="sidebar-foot">
-        <button id="sidebar-logout" class="nav-item nav-logout" type="button">
-          <span class="nav-icon">&#10162;</span>
-          <span class="nav-text">Logout</span>
+      <div class="sidebar-bottom">
+        <button id="sidebar-logout" class="nav-item logout-item" type="button">
+          <span class="nav-icon">⏻</span>
+          <span class="nav-text">Log out</span>
         </button>
       </div>
     </aside>
-
     <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
 
-    <div class="main-area">
+    <div class="dash-main">
       <header class="topbar">
         <div class="topbar-left">
-          <button id="hamburger" class="icon-btn hamburger" aria-label="Open menu" aria-expanded="false">
-            <span></span><span></span><span></span>
-          </button>
-          <h1 id="page-title" class="page-title">Overview</h1>
+          <button id="hamburger" class="icon-btn hamburger" aria-label="Open menu">☰</button>
+          <h1 id="page-title" class="page-title">Dashboard</h1>
         </div>
         <div class="topbar-right">
-          <button id="notif-btn" class="icon-btn" aria-label="Notifications" title="Notifications">&#128276;</button>
+          <button id="notif-btn" class="icon-btn" aria-label="Notifications" title="Notifications">🔔</button>
           <div class="user-chip">
-            <div id="user-avatar" class="avatar">U</div>
+            <span id="user-avatar" class="avatar">U</span>
             <div class="user-meta">
               <span id="user-name" class="user-name">User</span>
               <span id="user-role" class="user-role">role</span>
             </div>
           </div>
-          <button id="logout-btn" class="btn btn-ghost btn-sm" type="button">Logout</button>
+          <button id="logout-btn" class="btn btn-ghost btn-sm" type="button">Log out</button>
         </div>
       </header>
 
-      <main id="section-body" class="content"></main>
+      <main id="section-body" class="section-body"></main>
     </div>
   </div>
 
-  <!-- ===================== SHARED MODAL ===================== -->
-  <div id="modal-root" class="modal-root" hidden>
-    <div class="modal-backdrop" data-modal-close></div>
-    <div class="modal glass-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <div class="modal-head">
-        <h2 id="modal-title">Form</h2>
-        <button class="icon-btn" type="button" data-modal-close aria-label="Close">&times;</button>
-      </div>
-      <div id="modal-body" class="modal-body"></div>
-    </div>
-  </div>
-
-  <!-- Toast -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script src="js/app.js"></script>
